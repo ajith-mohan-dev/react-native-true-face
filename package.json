@@ -1,0 +1,20 @@
+{
+  "name": "face-sdk-monorepo",
+  "private": true,
+  "workspaces": [
+    "package",
+    "example"
+  ],
+  "scripts": {
+    "build": "yarn workspace react-native-trueface build",
+    "prepare:package": "yarn workspace react-native-trueface prepare",
+    "example:start": "yarn workspace facesdk-example start",
+    "example:android": "yarn workspace facesdk-example android",
+    "example:ios": "yarn workspace facesdk-example ios",
+    "pack:lib": "npm pack --workspace=react-native-trueface",
+    "lint": "yarn workspace facesdk-example lint"
+  },
+  "engines": {
+    "node": ">= 22.11.0"
+  }
+}

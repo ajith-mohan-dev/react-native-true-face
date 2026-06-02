@@ -1,0 +1,6 @@
+# Source is published for Metro; built lib is primary entry
+**/__tests__
+**/__fixtures__
+**/__mocks__
+*.log
+.DS_Store
