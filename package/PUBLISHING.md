@@ -19,7 +19,7 @@ npm publish --access public --otp=<your-2fa-code>
 
 ## Repository
 
-- https://github.com/ajith-mohan-dev/face-sdk
+- https://github.com/ajith-mohan-dev/react-native-true-face
 
 ## Verify tarball
 

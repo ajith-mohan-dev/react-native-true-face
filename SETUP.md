@@ -4,7 +4,7 @@
 
 | Path | Role |
 |------|------|
-| `package/` | npm library (`react-native-trueface`) — [GitHub](https://github.com/ajith-mohan-dev/face-sdk) |
+| `package/` | npm library (`react-native-trueface`) — [GitHub](https://github.com/ajith-mohan-dev/react-native-true-face) |
 | `example/` | React Native demo app consuming the local package |
 
 ## Stack

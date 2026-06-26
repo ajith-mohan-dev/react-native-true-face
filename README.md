@@ -2,7 +2,7 @@
 
 React Native face recognition SDK with **liveness detection** and **offline identification**. Ships bundled TFLite models and native modules for iOS and Android.
 
-**Repository:** [github.com/ajith-mohan-dev/face-sdk](https://github.com/ajith-mohan-dev/face-sdk)
+**Repository:** [github.com/ajith-mohan-dev/react-native-true-face](https://github.com/ajith-mohan-dev/react-native-true-face)
 
 ## Features
 
